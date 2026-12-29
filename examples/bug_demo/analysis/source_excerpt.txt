@@ -1,0 +1,6 @@
+`ifdef INJECT_BUG
+                // bug: one extra bit is injected into CRC for a specific payload
+                crc <= {crc[28:0], crc[31:29]} ^ mix ^
+                       ((in_data[7:0] == 8'hA5) ? 32'h0000_0100 : 32'h0000_0000);
+`else
+                crc <= {crc[28:0], crc[31:29]} ^ mix;

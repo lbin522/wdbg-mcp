@@ -1,0 +1,9 @@
+vcd	1	vcd run1 wall=0.76 user=0.43 sys=0.21 maxrss_kb=66136	build_dir_kb=1396
+vcd	2	vcd run2 wall=0.74 user=0.42 sys=0.22 maxrss_kb=66136	build_dir_kb=1396
+vcd	3	vcd run3 wall=0.72 user=0.43 sys=0.19 maxrss_kb=66132	build_dir_kb=1396
+fsdb_pli	1	fsdb_pli run1 wall=0.81 user=0.51 sys=0.24 maxrss_kb=66688	build_dir_kb=1660
+fsdb_pli	2	fsdb_pli run2 wall=0.81 user=0.51 sys=0.23 maxrss_kb=66716	build_dir_kb=1660
+fsdb_pli	3	fsdb_pli run3 wall=0.80 user=0.47 sys=0.27 maxrss_kb=68124	build_dir_kb=1660
+fsdb_kdb	1	fsdb_kdb run1 wall=0.96 user=0.58 sys=0.42 maxrss_kb=82156	build_dir_kb=1948
+fsdb_kdb	2	fsdb_kdb run2 wall=0.93 user=0.59 sys=0.35 maxrss_kb=82212	build_dir_kb=1948
+fsdb_kdb	3	fsdb_kdb run3 wall=0.95 user=0.60 sys=0.35 maxrss_kb=82200	build_dir_kb=1948

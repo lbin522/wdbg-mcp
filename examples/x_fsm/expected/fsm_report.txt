@@ -1,0 +1,82 @@
+Finite State Machine (fsm_test) Report
+---------------------------------------------
+Input Signals:
+	clk:Clock
+	go:Control
+	rst_n:Control
+
+Output Signals:
+	state[1:0]:Output
+
+Clock Signal:clk
+Clock Polarity:Rising
+Reset Condition1:!rst_n
+State Signal:state[1:0]
+Initial State:IDLE
+State Table:
+	IDLE=2'b00
+	BUSY=2'b01
+	DONE=2'b10
+	Others=Others
+=============================================
+= Detail State Report                       =
+=============================================
+Others	StateType:
+    Transitions:
+	 ->IDLE	
+
+    State Outputs:
+
+---------------------------------------------
+DONE	StateType:
+    Transitions:
+	 ->IDLE	
+
+    State Outputs:
+
+---------------------------------------------
+BUSY	StateType:
+    Transitions:
+	 ->DONE	
+
+    State Outputs:
+
+---------------------------------------------
+IDLE	StateType:NotCompleted
+    Transitions:
+	 ->BUSY	go
+
+    State Outputs:
+
+---------------------------------------------
+State Report
+---------------------------------------------
+// <<Format>>
+//     state_name: state_count
+	(Trap State): 0
+	BUSY: 400
+	DONE: 400
+	IDLE: 1204
+	Others: 0
+
+=============================================
+= Warning !!! Untested States Detected      =
+=============================================
+Please check the following state(s)
+	Others (Others)
+---------------------------------------------
+Transition Report
+---------------------------------------------
+// <<Format>>
+//     (from_state ->to_state): transition_count
+	(BUSY ->DONE): 400
+	(DONE ->IDLE): 400
+	(IDLE ->BUSY): 400
+	(Others ->IDLE): 0
+
+=============================================
+= Warning !!! Untested Transition Detected  =
+=============================================
+Please check the following transition(s)
+  Others (Others) ->IDLE (2'b00)
+---------------------------------------------

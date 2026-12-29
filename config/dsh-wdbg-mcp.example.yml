@@ -1,0 +1,28 @@
+# Merge this single insert entry into:
+#   ~/.dsh/profiles/web/cordis.patch.yml
+# Replace all /abs/path/... placeholders with your real paths.
+#
+# After editing, open a NEW DSH session (or reload the profile) so the MCP
+# tools appear as mcp__wdbg__*.
+- insert:
+    - id: wdbg-mcp
+      name: "@deepseek-ai/dsh-mcp-client"
+      config:
+        serverName: wdbg
+        transport: stdio
+        command: /abs/path/to/python3
+        args:
+          - /abs/path/to/wdbg-mcp/tools/wdbg_mcp.py
+        env:
+          VERDI_HOME: /path/to/verdi
+          NOVAS_HOME: /path/to/verdi
+          SNPSLMD_LICENSE_FILE: "27000@localhost.localdomain"
+          LM_LICENSE_FILE: /path/to/Synopsys.dat
+          WDBG_ROOTS: "/path/to/design:/path/to/sim"
+          WDBG_SESSION_MAX: "4"
+          WDBG_SESSION_IDLE: "1800"
+          WDBG_SESSION_ROOT: "/tmp"
+          PATH: "/path/to/verdi/bin:/usr/bin:/bin"
+        startupTimeoutMs: 20000
+        toolCallTimeoutMs: 200000
+        failOnStartupError: true

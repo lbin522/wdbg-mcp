@@ -1,0 +1,1 @@
+{"fmt":"vcd","found":true,"t_ns":900000,"expr":"tb.dut.state==3 & tb.dut.out_valid==1","sig":[{"name":"tb.dut.out_valid","w":1},{"name":"tb.dut.state","w":4}],"v":["1","3"],"wave":"wave.vcd","t_unit":"ns"}
